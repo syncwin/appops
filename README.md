@@ -1,6 +1,6 @@
 # AppOps (App Operator)
 
-A Claude plugin with one expert skill per app you work in, so Claude uses each app the right way: its screens, settings, projects, exports, publishing, plans and integrations. **Nowa** (the visual Flutter builder) is first; more apps follow.
+A Claude plugin with one expert skill per app you work in, so Claude uses each app the right way: its screens, settings, projects, exports, publishing, plans and integrations. **Nowa** (the visual Flutter builder) is first, then an **Android** phone from the PC; more apps follow.
 
 **Download:** [appops.plugin](https://github.com/syncwin/appops/releases/latest/download/appops.plugin) (always the latest release)
 
@@ -18,6 +18,7 @@ AppOps never writes code. When a job needs code it hands a short request to a de
 | App | Skill | Checked on |
 |---|---|---|
 | Nowa | `appops-nowa` | Nowa 3.16.4 (28 Oct 2026) |
+| Android phone | `appops-android` | Official docs and AOSP source (22 Dec 2026); not yet on a live phone |
 
 ## Install
 ```

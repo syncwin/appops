@@ -1,8 +1,8 @@
 # appops agent guide
 
-AppOps Claude plugin: one expert skill per desktop or web app (Nowa first). It operates apps and never writes code.
+AppOps Claude plugin: one expert skill per desktop or web app (Nowa first, then Android). It operates apps and never writes code.
 
-**Structure (single branch, `main`):** the shipped plugin is `adapters/claude/` (`.claude-plugin/plugin.json`, `skills/appops` router and `skills/appops-nowa`, `prompts/`, `assets/icon.png`, `evals/router/cases.json` and `evals/evals.json`, plus copies of README, CHANGELOG, LICENSE, CREDITS, PUBLIC-SAFETY, `.gitignore`). The root keeps `.claude-plugin/marketplace.json` (source `./adapters/claude`), the same docs, `evals/` (live model cases, not shipped) and `.github/` (release workflow). Edit the docs in both places and keep the copies identical.
+**Structure (single branch, `main`):** the shipped plugin is `adapters/claude/` (`.claude-plugin/plugin.json`, `skills/appops` router, `skills/appops-nowa`, `skills/appops-android`, `prompts/`, `assets/icon.png`, `evals/router/cases.json` and `evals/evals.json`, plus copies of README, CHANGELOG, LICENSE, CREDITS, PUBLIC-SAFETY, `.gitignore`). The root keeps `.claude-plugin/marketplace.json` (source `./adapters/claude`), the same docs, `evals/` (live model cases, not shipped) and `.github/` (release workflow). Edit the docs in both places and keep the copies identical.
 
 ## Commands
 - Validate: `claude plugin validate adapters/claude --strict` and `claude plugin validate . --strict` (marketplace)

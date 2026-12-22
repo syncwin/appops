@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.4.0] - 2026-12-22
+
+### Added
+- `appops-android`: operate a connected Android phone from the PC (connect, MIUI/HyperOS install fix, remove and restore apps, read-only call log and contacts, screen driving, spam-blocker backups). Claims are marked verified, field or unverified; not yet tested on a live phone.
+
+### Changed
+- The router routes Android requests and its default question names Android.
+
 ## [0.3.0] - 2026-12-22
 
 ### Added
