@@ -21,6 +21,7 @@ AppOps Claude plugin: one expert skill per desktop or web app (Nowa first). It o
 - **Never publish secrets or private data** (keys, tokens, passwords, personal contact data, client names, internal URLs, local paths) in this repo or anything it builds.
 - Run the closest check and the full gate before committing. Never delete or weaken tests or evals. Report failed, skipped or timed-out runs honestly; NOT RUN is never a pass.
 - Follow neighbouring files. Keep each `SKILL.md` under 500 lines; move detail into `references/`.
+- Versions start at 0.0.1: patch for fixes, minor for features; 1.0.0 only when the owner says so.
 - On release, bump `version` in `adapters/claude/.claude-plugin/plugin.json` and the plugin entry in `.claude-plugin/marketplace.json`; add a `CHANGELOG.md` entry per behavior change (root and `adapters/claude/` copies). Release: push a `v<version>` tag; `release-plugin.yml` builds `appops.plugin`.
 - No commits, pushes or PRs unless asked. Work on a branch and open a PR; never push to main.
 - No new dependencies without asking (scripts stay on the Python standard library).

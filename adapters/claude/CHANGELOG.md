@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.0] - 2026-12-22
+
+### Added
+- House rules: ask once at the start for any sign-in; never solve a CAPTCHA; no synthetic paste or typing into a live code editor; check undo before closing.
+- Apps without a connector: a command-line harness only after an audit, listed by AppOps; send and delete ask first.
+- App driving over about 5 steps runs on a cheap agent when agents are available, with a short status every few steps.
+
 ## [0.2.1] - 2026-11-14
 
 ### Fixed
