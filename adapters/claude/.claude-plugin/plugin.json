@@ -1,8 +1,8 @@
 {
   "name": "appops",
   "displayName": "AppOps",
-  "version": "0.3.0",
-  "description": "AppOps (App Operator): one expert skill per desktop or web app, so Claude operates each app the right way - its screens, settings, limits, exports and integrations. Nowa (visual Flutter builder) first.",
+  "version": "0.4.0",
+  "description": "AppOps (App Operator): one expert skill per desktop or web app, so Claude operates each app the right way - its screens, settings, limits, exports and integrations. Nowa (visual Flutter builder) first, plus a connected Android phone.",
   "author": {
     "name": "@wasimness",
     "company": "SyncWin",
@@ -14,6 +14,7 @@
   "license": "MIT",
   "keywords": [
     "app-operator",
+    "android",
     "nowa",
     "flutter",
     "visual-builder",
@@ -26,7 +27,7 @@
   "termsOfServiceUrl": "https://syncwin.com/terms-and-conditions/",
   "metadata": {
     "displayName": "AppOps",
-    "version": "0.3.0",
+    "version": "0.4.0",
     "releaseStage": "beta",
     "author": "@wasimness",
     "company": "SyncWin",
