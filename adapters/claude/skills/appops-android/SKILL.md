@@ -14,7 +14,7 @@ Claims in the references are marked **verified** (source linked), **field** (see
 
 ## Order of work
 1. **Connect** and check the lock state (`references/connect-and-install.md`). A connected mobile MCP first, `adb` second.
-2. **Plan and save a way back** (house rules §1): the removed-apps list, a rules export, the old setting value.
+2. **Plan and save a way back** (house rules section 1): the removed-apps list, a rules export, the old setting value.
 3. **Do the job:**
 
 | Job | Reference |
@@ -25,13 +25,13 @@ Claims in the references are marked **verified** (source linked), **field** (see
 
 4. **Check on the phone** and restore anything changed only for the job.
 
-## Safety (on top of house rules §3)
+## Safety (on top of house rules section 3)
 - Ask for a yes **each time** before: removing or disabling apps (one yes per named list), sending a message or placing a call, changing a setting, importing rules.
 - Never factory reset, wipe or clear data. Never root or unlock the bootloader.
 - The user unlocks the phone and types every PIN, password and code.
 - Phone data (numbers, names, call history, messages, screen dumps, screenshots) stays out of project files, commits, memory and logs; delete temporary dumps after use.
 
 ## Out of scope
-iPhone; rooting; bootloader unlock; regional number-series blocking rules; building Android apps (hand to `fsdevops` when installed, house rules §4).
+iPhone; rooting; bootloader unlock; regional number-series blocking rules; building Android apps (hand to `fsdevops` when installed, house rules section 4).
 
 Finish with a scratchpad: device model and Android version, method, changes, restore steps, checks (PASS / FAIL / NOT RUN), open items.
