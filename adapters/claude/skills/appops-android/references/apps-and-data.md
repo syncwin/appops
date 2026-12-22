@@ -4,7 +4,7 @@
 1. List first: `adb shell pm list packages` (verified: https://developer.android.com/tools/adb). Show the candidates with a plain name and the effect of removing each.
 2. One yes per named list. Never remove core system, launcher, phone, keyboard or security packages; unsure means keep.
 3. Remove for the main user only: `adb shell pm uninstall -k --user 0 <pkg>`. `-k` keeps the app's data (verified: https://github.com/aosp-mirror/platform_frameworks_base/blob/master/services/core/java/com/android/server/pm/PackageManagerShellCommand.java).
-4. Restore: `adb shell cmd package install-existing <pkg>` (verified, same source). It works for a package still on the phone, such as a preinstalled one; an app the user installed may need reinstalling (unverified).
+4. Restore: `adb shell cmd package install-existing <pkg>` (verified, same source). It works only for a package still on the phone, such as a preinstalled one. Removing an app the user installed deletes its APK, and `install-existing` cannot bring it back: before the yes, save the APK or confirm it can be reinstalled, and say that its kept data may not be reusable.
 5. Uninstall fails (for example code -1000; field): `adb shell pm disable-user --user 0 <pkg>` (verified: https://developer.android.com/tools/adb); undo with `pm enable <pkg>`.
 6. Keep a list per device of what was removed or disabled (package names and date), where the user chooses, outside any repo. Test one remove and restore before a long list.
 

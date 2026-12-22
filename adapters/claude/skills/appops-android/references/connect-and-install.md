@@ -11,6 +11,6 @@ Symptom: `INSTALL_FAILED_USER_RESTRICTED` when installing from the PC. Cause: th
 
 Fix, done by the user because it changes system settings (field, menu names vary by version):
 1. Developer options: tap **Reset to default values** 6 times to reveal **MIUI optimization**.
-2. Turn **MIUI optimization** off, then retry the install.
+2. Turn **MIUI optimization** off, then retry the install. Turn it back on afterwards if the user wants the old behaviour.
 
 A verification log line saying the APK is allowed shows the APK itself is fine and the block is the prompt (field).

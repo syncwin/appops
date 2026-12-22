@@ -15,7 +15,7 @@ Read top to bottom. A row matches when any trigger phrase appears in the request
 | Order | Trigger phrases | Skill |
 |---|---|---|
 | 1 | nowa; nowa desktop; nowa.dev; nowa board; circuit logic; instant play; connect external agent | `appops-nowa` |
-| 2 | android phone; android device; my android; adb; miui; hyperos; debloat; call log; spamblocker; spam blocker; spam-blocking app; install_failed_user_restricted; !iphone; !ios; !build my; !build an; !build the | `appops-android` |
+| 2 | android phone; android device; my android; my phone; bloatware; xiaomi; adb; miui; hyperos; debloat; call log; spamblocker; spam blocker; spam-blocking app; install_failed_user_restricted; !iphone; !ios; !flutter; !kotlin; !compile; !logcat; !android app; !blocker app; !build my; !build an; !build the | `appops-android` |
 
 **Tie-break rules:** a request that names a supported app goes to that app's skill even when it also mentions code; the code part is handed off afterwards (see Working with a developer plugin). A request about writing, refactoring or reviewing app code with no app operation is not routed here.
 
