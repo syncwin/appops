@@ -3,7 +3,7 @@
     {
       "id": "90c1f4f6679c51ff6a93e0584a151b38",
       "title": "AppOps",
-      "description": "AppOps (App Operator): one expert skill per desktop or web app, so Claude operates each app the right way - its screens, settings, limits, exports and integrations. Fill in the task and run AppOps in one step.",
+      "description": "AppOps (App Operator): one skill with a how-to file per desktop or web app, so Claude operates each app the right way - its screens, settings, limits, exports and integrations. Fill in the task and run AppOps in one step.",
       "content": "# AppOps\n\nRun /appops and help me with the task below. Talk to me in plain words and ask only what you need from me.\n\n* **Task:** `{{task}}`\n* **Files:** `{{files}}`\n* **Details:** `{{details}}`\n\nIf something you need is missing, ask for it in one short message, then continue.\n\nBefore you create, change, send, publish, or delete anything, show a short plan and wait for my yes. Read-only checks run without it.",
       "variables": {
         "task": {

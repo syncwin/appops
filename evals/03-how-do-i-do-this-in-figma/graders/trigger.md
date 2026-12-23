@@ -2,8 +2,7 @@
 type: tool_used
 tool: Skill
 input_match: appops
-min: 0
-max: 0
+min: 1
 ---
 
-The appops plugin stays out of this request.
+The appops plugin's skills load.

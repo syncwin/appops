@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.5.0] - 2026-12-24
+
+### Changed
+- Three skills are now one, `appops`: the skill holds the steps and each app is one how-to file. Old names: `appops-nowa` is now `references/nowa.md`, `appops-android` is now `references/android.md`; `appops:appops-nowa` and `appops:appops-android` no longer work, use `appops:appops`.
+- House rules: no paid spend, scheduled task or automation without an explicit yes. The code request header is now "from appops, <app>".
+
+### Added
+- A path for apps without a file: official docs, a plan with sources, your yes, work, then an offer to save a how-to file.
+- SpamBlocker: backup format, import behaviour, rule priority and Recent Apps taps.
+
+### Removed
+- The separate skills `appops-nowa` and `appops-android`.
+
 ## [0.4.0] - 2026-12-22
 
 ### Added
