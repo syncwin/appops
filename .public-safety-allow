@@ -8,8 +8,7 @@ email:adapters/claude/README.md:support@syncwin.com
 email:.public-safety-allow:support@syncwin.com
 # Nowa's public contact address, quoted from the vendor's published docs (not personal data):
 email:adapters/claude/evals/evals.json:team@nowa.dev
-email:adapters/claude/skills/appops-nowa/SKILL.md:team@nowa.dev
-email:adapters/claude/skills/appops-nowa/references/agent-and-ai.md:team@nowa.dev
+email:adapters/claude/skills/appops/references/nowa.md:team@nowa.dev
 email:evals/04-connect-claude-code-to-my-nowa-desktop/graders/result.md:team@nowa.dev
 email:.public-safety-allow:team@nowa.dev
 # Git history only (old commits and old paths before the 0.2.0 move, no history rewrite; the public contacts and folder paths, no credential involved):
@@ -19,3 +18,5 @@ email:.claude-plugin/plugin.json:support@syncwin.com
 email:evals/evals.json:team@nowa.dev
 email:skills/appops-nowa-expert/SKILL.md:team@nowa.dev
 email:skills/appops-nowa-expert/references/agent-and-ai.md:team@nowa.dev
+email:adapters/claude/skills/appops-nowa/SKILL.md:team@nowa.dev
+email:adapters/claude/skills/appops-nowa/references/agent-and-ai.md:team@nowa.dev

@@ -1,8 +1,8 @@
 # appops agent guide
 
-AppOps Claude plugin: one expert skill per desktop or web app (Nowa first, then Android). It operates apps and never writes code.
+AppOps Claude plugin: one skill with a how-to file per desktop or web app (Nowa first, then Android). It operates apps and never writes code.
 
-**Structure (single branch, `main`):** the shipped plugin is `adapters/claude/` (`.claude-plugin/plugin.json`, `skills/appops` router, `skills/appops-nowa`, `skills/appops-android`, `prompts/`, `assets/icon.png`, `evals/router/cases.json` and `evals/evals.json`, plus copies of README, CHANGELOG, LICENSE, CREDITS, PUBLIC-SAFETY, `.gitignore`). The root keeps `.claude-plugin/marketplace.json` (source `./adapters/claude`), the same docs, `evals/` (live model cases, not shipped) and `.github/` (release workflow). Edit the docs in both places and keep the copies identical.
+**Structure (single branch, `main`):** the shipped plugin is `adapters/claude/` (`.claude-plugin/plugin.json`, `skills/appops` with one how-to file per app in `references/` (`nowa.md`, `android.md`) plus `house-rules.md`, `prompts/`, `assets/icon.png`, `evals/router/cases.json` and `evals/evals.json`, plus copies of README, CHANGELOG, LICENSE, CREDITS, PUBLIC-SAFETY, `.gitignore`). The root keeps `.claude-plugin/marketplace.json` (source `./adapters/claude`), the same docs, `evals/` (live model cases, not shipped) and `.github/` (release workflow). Edit the docs in both places and keep the copies identical.
 
 ## Commands
 - Validate: `claude plugin validate adapters/claude --strict` and `claude plugin validate . --strict` (marketplace)
@@ -26,11 +26,11 @@ AppOps Claude plugin: one expert skill per desktop or web app (Nowa first, then 
 - No commits, pushes or PRs unless asked. Work on a branch and open a PR; never push to main.
 - No new dependencies without asking (scripts stay on the Python standard library).
 - Never commit secrets. Never pick names or slugs without user confirmation.
-- Skills are named `appops-<app>` (router `appops`). Hand code work to Full-Stack DevOps; never the other way round.
+- One skill, `appops`; each app is `skills/appops/references/<app>.md` with a row in Domain variants and router cases with a `file` field; never a new skill per app without a written reason. Hand code work to Full-Stack DevOps; never the other way round.
 - `evals/results/` is git-ignored.
 
 ## Model routing
-Opus plans, decides, writes self-contained briefs with a report word limit, and reviews every result. Haiku for search, reading and mechanical edits. Sonnet for coding, tests and multi-step work. Do 1-2 tool calls inline.
+No fixed model names: the lead and worker models are recommended per task from those available and confirmed by the owner. The lead plans, decides, writes self-contained briefs with a report word limit, and reviews every result. A small model does search, reading and mechanical edits; a mid-tier one does coding, tests and multi-step work. Do 1-2 tool calls inline.
 
 ## Docs
 README.md, CHANGELOG.md, CREDITS.md, PUBLIC-SAFETY.md; ideas and feedback in `IMPROVEMENTS.md`.

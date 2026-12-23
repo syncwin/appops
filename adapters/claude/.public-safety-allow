@@ -6,6 +6,8 @@ email:README.md:support@syncwin.com
 email:.public-safety-allow:support@syncwin.com
 # Nowa's public contact address, quoted from the vendor's published docs (not personal data):
 email:evals/evals.json:team@nowa.dev
+email:skills/appops/references/nowa.md:team@nowa.dev
+email:.public-safety-allow:team@nowa.dev
+# Git history only (removed paths):
 email:skills/appops-nowa/SKILL.md:team@nowa.dev
 email:skills/appops-nowa/references/agent-and-ai.md:team@nowa.dev
-email:.public-safety-allow:team@nowa.dev

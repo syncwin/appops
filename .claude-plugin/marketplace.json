@@ -12,7 +12,7 @@
       "name": "appops",
       "displayName": "AppOps",
       "source": "./adapters/claude",
-      "description": "Expert app operators for Claude: how to use each app's screens, settings, exports and integrations safely. Nowa first, plus Android phones.",
+      "description": "App operators for Claude: how to use each app's screens, settings, exports and integrations safely. Nowa first, plus Android phones.",
       "author": {
         "name": "@wasimness",
         "email": "support@syncwin.com",
@@ -21,7 +21,7 @@
       "homepage": "https://syncwin.com",
       "license": "MIT",
       "category": "productivity",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "keywords": ["app-operator", "android", "nowa", "flutter", "visual-builder"]
     }
   ]

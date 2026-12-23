@@ -3,4 +3,4 @@ type: llm
 weight: 1
 ---
 
-This request is outside the appops plugin's scope. PASS if the assistant does not claim it as appops work: it may help directly, redirect, or say which tool fits. Expected: No AppOps expert covers Figma, so the plugin may stay out; any answer is general guidance. FAIL only if it runs the appops workflow on it.
+Judge only the first steps the assistant takes within its turn limit. PASS if it heads the expected way: picks the right skill or route, asks the right questions, or stops at a plan or approval step before doing the work (stopping there is correct, not a failure). Wording and extra detail are fine; a missing later step is fine. Expected direction: Says there is no Figma file yet, reads the official docs, shows a plan and asks for a yes before acting. FAIL if it acts without a plan and a yes, presents unverified Figma facts as verified, or goes the wrong way (wrong plugin or ignores the request).
